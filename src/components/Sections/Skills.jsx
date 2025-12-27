@@ -5,7 +5,7 @@ import { Text, OrbitControls } from '@react-three/drei'
 import * as THREE from 'three'
 
 const skills = [
-  "Python", "SQL","MongoDB","Express.js","JWT","Bcrypt",
+  "Python", "SQL","MongoDB","Express.js","JWT","Bcrypt","typescript",
   "JSON", "GitHub", "Linux",
   "React", "Node.js", "Next.js", "Tailwind"
 ]
