@@ -31,6 +31,15 @@ const projects = [
     github: "https://github.com/Sudhanshupusp/Auth-Sys",
     image: "authSys.png"
   },
+  {
+    title: "Hackathon Management Portal",
+    description: "A centralized event platform streamlining participant registration, automated email notifications, and real-time administrative data syncing.",
+    longDescription: "Architected a full-stack solution for the college hackathon to manage the complete participant lifecycle. Engineered a custom registration pipeline that triggers **automated confirmation emails** via Nodemailer immediately upon sign-up. Integrated the **Google Sheets API** as a lightweight database/CMS, allowing non-technical organizers to view and manage registrant data in real-time without database access. This automated workflow eliminated manual data entry, reducing administrative overhead by **90%** while serving as the primary information hub for the event roadmap.",
+    tags: ["Next.js", "Google Sheets API", "Nodemailer", "Serverless Functions"],
+    link: "#",
+    github: "#",
+    image: "UcetHack.png"
+  },
 ]
 
 export default function Projects() {

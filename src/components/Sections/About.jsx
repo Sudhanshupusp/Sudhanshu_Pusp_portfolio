@@ -4,7 +4,7 @@ import { motion } from 'framer-motion'
 import { Code, Terminal, Database, Award } from 'lucide-react'
 
 const timeline = [
-  { label: 'Years Experience', value: '6 month', icon: Terminal },
+  { label: 'Month Experience', value: '6+', icon: Terminal },
   { label: 'Tech Stack', value: 'Full Stack', icon: Database },
 ]
 
